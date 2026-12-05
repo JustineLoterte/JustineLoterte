@@ -60,8 +60,8 @@ Here are the tools, languages, and technologies I work with:
 
 *Here is a collection of my interface designs, wireframes, and prototyping work using Figma.*
 
-- ☕ **[Coffee Roasters Brand Design](https://www.figma.com/design/SIffSk5uWErcl9MKLBZsbl/Loterte-Justine-R_LAB-ACTIVITY-1---Coffee-Roasters?node-id=0-1&p=f&t=mmC74NtN3Dh2fkFs-0)** *- Lab Activity 1: Brand identity and UI concept.*
-- 💍 **[Jewelry Brand Design](https://www.figma.com/design/8A5AIkoYlBsPOokSzg7SR3/Loterte-Justine-R._LAB-ACTIVITY-2---Jewelry-Brand?t=mmC74NtN3Dh2fkFs-0)** *- Lab Activity 2: E-commerce UI design.*
+- ☕ **[Coffee Roasters Brand Design](https://www.figma.com/design/SIffSk5uWErcl9MKLBZsbl/Loterte-Justine-R_LAB-ACTIVITY-1---Coffee-Roasters?node-id=0-1&p=f&t=mmC74NtN3Dh2fkFs-0)** *-Brand identity and UI concept.*
+- 💍 **[Jewelry Brand Design](https://www.figma.com/design/8A5AIkoYlBsPOokSzg7SR3/Loterte-Justine-R._LAB-ACTIVITY-2---Jewelry-Brand?t=mmC74NtN3Dh2fkFs-0)** *-E-commerce UI design.*
 - 📱 **[ Professional Photography Portfolio](https://www.figma.com/design/b7TtGMkwFEbNXcmjPCmaqM/Untitled?t=mmC74NtN3Dh2fkFs-0)** *- General UI/UX exploration and wireframing.*
 - 📊 **[More Design Project](https://www.figma.com/design/jwWb8iCXNRnEOQqZ2rPwPS/%22%22SAD%22%22-Lab-3-4-and-5?node-id=27-2&p=f&t=SPYb0stuOSZXfeMt-0)** *- Systems Analysis and Design: Interface prototyping.*
 
